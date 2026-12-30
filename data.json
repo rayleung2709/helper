@@ -1499,9 +1499,58 @@
       "item": "Salary for December (Remainder)",
       "category": "salary",
       "amount": 4100
+    },
+    {
+      "id": 1798631803828,
+      "date": "2026-12-31",
+      "item": "Salary for December",
+      "category": "salary",
+      "amount": 5100
+    },
+    {
+      "id": 1798631820093,
+      "date": "2026-12-06",
+      "item": "Working on a Holiday",
+      "category": "buyout",
+      "amount": 168
+    },
+    {
+      "id": 1798631837170,
+      "date": "2026-12-13",
+      "item": "Working on a Holiday",
+      "category": "buyout",
+      "amount": 168
+    },
+    {
+      "id": 1798631846441,
+      "date": "2026-12-20",
+      "item": "Working on a Holiday",
+      "category": "buyout",
+      "amount": 168
+    },
+    {
+      "id": 1798631854226,
+      "date": "2026-12-27",
+      "item": "Working on a Holiday",
+      "category": "buyout",
+      "amount": 168
+    },
+    {
+      "id": 1798631876579,
+      "date": "2026-12-25",
+      "item": "Statutory Holiday Bonus",
+      "category": "sh",
+      "amount": 168
+    },
+    {
+      "id": 1798631884532,
+      "date": "2026-12-26",
+      "item": "Statutory Holiday Bonus",
+      "category": "sh",
+      "amount": 168
     }
   ],
   "meta": {
-    "lastModified": "2026-12-02T16:22:07.846Z"
+    "lastModified": "2026-12-30T11:58:04.532Z"
   }
 }
